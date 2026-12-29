@@ -1,4 +1,5 @@
 using Application.Emails;
+using MailKit;
 using MailKit.Net.Smtp;
 using MailKit.Security;
 using MimeKit;

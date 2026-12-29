@@ -24,5 +24,6 @@
         <PackageReference Include="Serilog.AspNetCore" />
         <PackageReference Include="Serilog.Sinks.Console" />
         <PackageReference Include="Serilog.Sinks.Seq" />
+        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 </Project>
