@@ -99,7 +99,7 @@ cd GamesEdge
 ### Run with Docker (recommended)
 
 ```bash
-docker compose up -build
+docker compose up --build
 ```
 
 | Service | UI | Endpoint |
